@@ -1,0 +1,3 @@
+[submodule "modules/essentia"]
+	path = modules/essentia
+	url = https://github.com/MTG/essentia
